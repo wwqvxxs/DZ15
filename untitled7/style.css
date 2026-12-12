@@ -1,0 +1,428 @@
+/* Основные настройки */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #31234A;
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 6%;
+    background-color: white;
+    box-shadow: 0 3px 14px rgba(49, 35, 74, 0.06);
+}
+
+.logo {
+    color: #7C3AED;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #A855F7;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #514466;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #A855F7;
+}
+
+.nav-button {
+    padding: 10px 20px;
+    color: white;
+    background-color: #7C3AED;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #6D28D9;
+}
+
+/* Hero с градиентным затемнением */
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+    background-image:
+            linear-gradient(rgba(15, 23, 42, 0.7), rgba(124, 58, 237, 0.5)),
+            url("https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #E9D5FF;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    margin: 18px 0;
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.hero-description {
+    max-width: 500px;
+    margin-bottom: 28px;
+    color: #F3E8FF;
+    font-size: 1.1rem;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 25px;
+    color: white;
+    background-color: #A855F7;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #7C3AED;
+    transform: translateY(-3px);
+}
+
+/* Общие настройки секций */
+.section {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 75px 25px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.section-label {
+    color: #A855F7;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    margin: 10px 0;
+    color: #31234A;
+    font-size: 2rem;
+}
+
+.section-heading > p:last-child {
+    color: #7B708A;
+}
+
+/* Задание 1: карточки услуг */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    background-color: #FFFFFF;
+    border: 1px solid #EDE9FE;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.service-card:hover {
+    box-shadow: 0 10px 28px rgba(124, 58, 237, 0.18);
+    transform: translateY(-5px);
+}
+
+.featured-service {
+    background-color: #F3E8FF;
+    border-color: #D8B4FE;
+}
+
+.service-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 18px;
+    color: #7C3AED;
+    background-color: #EDE9FE;
+    border-radius: 14px;
+    font-size: 2rem;
+}
+
+.service-number {
+    color: #A855F7;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.service-card h3 {
+    margin: 5px 0 10px;
+    color: #4C1D95;
+    font-size: 1.3rem;
+}
+
+.service-description {
+    flex-grow: 1;
+    color: #71647F;
+    font-size: 0.95rem;
+}
+
+.service-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.service-price {
+    color: #7C3AED;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.service-link {
+    color: #A855F7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.service-link:hover {
+    color: #6D28D9;
+}
+
+/* Задание 3: Glassmorphism */
+.glass-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 470px;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #7C3AED, #D946EF, #6366F1);
+}
+
+.glass-card {
+    max-width: 550px;
+    padding: 40px;
+    color: white;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(49, 27, 85, 0.15);
+}
+
+.glass-label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.glass-card h2 {
+    margin: 15px 0;
+    font-size: 2rem;
+}
+
+.glass-card p {
+    color: #F5EFFF;
+    line-height: 1.7;
+}
+
+.glass-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    color: #6D28D9;
+    background-color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+
+.glass-button:hover {
+    transform: translateY(-3px);
+}
+
+/* Контактная форма */
+.contact {
+    max-width: 700px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #EDE9FE;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+.contact-form label {
+    margin: 12px 0 7px;
+    color: #4C1D95;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    color: #31234A;
+    background-color: #F8FAFC;
+    border: 1px solid #DDD6FE;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #A855F7;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.13);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    margin-top: 20px;
+    padding: 14px;
+    color: white;
+    background-color: #7C3AED;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #6D28D9;
+}
+
+.form-status {
+    color: #7C3AED;
+    text-align: center;
+}
+
+/* Подвал */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 6%;
+    background-color: #31234A;
+}
+
+.footer .logo {
+    color: white;
+}
+
+.footer p {
+    color: #DDD6FE;
+    font-size: 0.85rem;
+}
+
+/* Адаптация для планшетов */
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 550px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .menu {
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 40px 25px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .glass-card {
+        padding: 25px;
+    }
+
+    .glass-card h2 {
+        font-size: 1.6rem;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

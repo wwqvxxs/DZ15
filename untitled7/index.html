@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lavender Space — Студия красоты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Навигация -->
+<header class="navbar">
+  <a href="#" class="logo">LAVENDER<span>SPACE</span></a>
+
+  <nav class="menu">
+    <a href="#home">Главная</a>
+    <a href="#services">Услуги</a>
+    <a href="#about">О студии</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <a href="#contact" class="nav-button">Записаться</a>
+</header>
+
+<main>
+
+  <!-- Задание 2: Hero с градиентом поверх фотографии -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-label">ТВОЁ ВРЕМЯ ДЛЯ СЕБЯ</p>
+      <h1>Красота начинается<br>с заботы о себе</h1>
+      <p class="hero-description">
+        Открой пространство спокойствия, ухода
+        и маленьких ежедневных удовольствий.
+      </p>
+      <a href="#services" class="hero-button">Наши услуги</a>
+    </div>
+  </section>
+
+  <!-- Задание 1: карточки услуг -->
+  <section class="services section" id="services">
+    <div class="section-heading">
+      <p class="section-label">ЧТО МЫ ПРЕДЛАГАЕМ</p>
+      <h2>Выбери свою процедуру</h2>
+      <p>Профессиональный уход и внимание к каждой детали.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="service-icon">✿</div>
+        <p class="service-number">01 / УХОД</p>
+        <h3>Уход за лицом</h3>
+        <p class="service-description">
+          Процедуры для свежести, увлажнения и здорового сияния кожи.
+        </p>
+        <div class="service-bottom">
+          <span class="service-price">45 €</span>
+          <a href="#contact" class="service-link">Подробнее →</a>
+        </div>
+      </article>
+
+      <article class="service-card featured-service">
+        <div class="service-icon">✧</div>
+        <p class="service-number">02 / ВОЛОСЫ</p>
+        <h3>Восстановление волос</h3>
+        <p class="service-description">
+          Питание, гладкость и блеск для красивых и ухоженных волос.
+        </p>
+        <div class="service-bottom">
+          <span class="service-price">65 €</span>
+          <a href="#contact" class="service-link">Подробнее →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">♡</div>
+        <p class="service-number">03 / РЕЛАКС</p>
+        <h3>Массаж и отдых</h3>
+        <p class="service-description">
+          Время расслабиться, восстановить силы и отвлечься от забот.
+        </p>
+        <div class="service-bottom">
+          <span class="service-price">50 €</span>
+          <a href="#contact" class="service-link">Подробнее →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Задание 3: Glassmorphism -->
+  <section class="glass-section" id="about">
+    <div class="glass-card">
+      <p class="glass-label">LAVENDER SPACE</p>
+      <h2>Место, где можно выдохнуть</h2>
+      <p>
+        Мы создали уютную атмосферу, в которой каждая процедура
+        становится приятным временем для себя.
+      </p>
+      <a href="#contact" class="glass-button">Познакомиться с нами</a>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="contact section" id="contact">
+    <div class="section-heading">
+      <p class="section-label">БУДЕМ РАДЫ ВСТРЕЧЕ</p>
+      <h2>Запишись на процедуру</h2>
+      <p>Оставь сообщение, и мы свяжемся с тобой.</p>
+    </div>
+
+    <form class="contact-form" id="contact-form">
+      <label for="name">Твоё имя</label>
+      <input type="text" id="name" name="name"
+             placeholder="Как тебя зовут?" required>
+
+      <label for="email">Электронная почта</label>
+      <input type="email" id="email" name="email"
+             placeholder="name@example.com" required>
+
+      <label for="message">Какую услугу хочешь выбрать?</label>
+      <textarea id="message" name="message" rows="4"
+                placeholder="Напиши своё сообщение..." required></textarea>
+
+      <button type="submit" class="submit-button">Отправить заявку</button>
+      <p class="form-status" id="form-status"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <a href="#" class="logo">LAVENDER<span>SPACE</span></a>
+  <p>© 2026 Lavender Space. Все права защищены.</p>
+</footer>
+
+<script>
+  document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("form-status").textContent =
+            "Спасибо! Ваша заявка принята.";
+
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
